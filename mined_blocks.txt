@@ -1,0 +1,47 @@
+Výška bloku: 0
+Hash bloku: 00c778aeeaa777f282ca00a72bba8d5d
+Hash předchozího: -
+Data: ae83a31daf023aecc9b07ed6edda6530 -> Hash(Data RAW)
+Data RAW: 181814 -> (Random číslo)
+Nonce: 554
+Obtížnost: 2
+
+Výška bloku: 1
+Hash bloku: 00a6601250a7a1c0fe7bcb1c1666ac07
+Hash předchozího: 00c778aeeaa777f282ca00a72bba8d5d
+Data: 4518dce1066da11646b8e635861329f8 -> Hash(Data RAW)
+Data RAW: 788543 -> (Random číslo)
+Nonce: 5
+Obtížnost: 2
+
+Výška bloku: 2
+Hash bloku: 000558f42aafcca3699992a519a08ca0
+Hash předchozího: 00a6601250a7a1c0fe7bcb1c1666ac07
+Data: f44c491c8fb7b8f6009dde9934d8f7c5 -> Hash(Data RAW)
+Data RAW: 980105 -> (Random číslo)
+Nonce: 5435
+Obtížnost: 3
+
+Výška bloku: 3
+Hash bloku: 00006fc51c156e427948ea10c512e12c
+Hash předchozího: 000558f42aafcca3699992a519a08ca0
+Data: 29678ea171456db32f0bc6aa2edcada8 -> Hash(Data RAW)
+Data RAW: 401786 -> (Random číslo)
+Nonce: 9924
+Obtížnost: 4
+
+Výška bloku: 4
+Hash bloku: 0000025c9bd7631c2bdcb8a8c5b22ea0
+Hash předchozího: 00006fc51c156e427948ea10c512e12c
+Data: e570c38e5ccc3f3221ef09f0ca128d1e -> Hash(Data RAW)
+Data RAW: 643384 -> (Random číslo)
+Nonce: 2979380
+Obtížnost: 5
+
+Výška bloku: 5
+Hash bloku: 000000718f7183dc034bd8b79e69619a
+Hash předchozího: 0000025c9bd7631c2bdcb8a8c5b22ea0
+Data: dcc371ab5736263033387671a8715af5 -> Hash(Data RAW)
+Data RAW: 939706 -> (Random číslo)
+Nonce: 42362341
+Obtížnost: 6
